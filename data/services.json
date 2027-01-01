@@ -1,0 +1,506 @@
+[
+ {
+  "id": "usa-1",
+  "country": "USA",
+  "name": "ATS Resume + Cover Letter",
+  "currency": "USD",
+  "price_text": "USD 30 + 10 = USD 40 total. Minimum US market $100. One page ATS resume plus cover letter tailored to one posting in 100% American English on US Letter paper",
+  "documents": "ATS Resume USD 30, Cover Letter USD 10",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-2",
+  "country": "USA",
+  "name": "Job Application, Interview Thank-You and Salary Letters",
+  "currency": "USD",
+  "price_text": "USD 10 to 14 per letter. Minimum US market $25-$75. Four career letters typed from the visitor's facts: application, interview thank-you, salary negotiation, promotion request",
+  "documents": "Job Application Letter USD 10, Interview Thank-You Letter USD 10, Salary Negotiation Letter USD 14, Promotion Request Letter USD 12",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-3",
+  "country": "USA",
+  "name": "US Business and HR Letters (At-Will Offer and EVL Bundle)",
+  "currency": "USD",
+  "price_text": "USD 12 + 10 = USD 22 total. Minimum US market $55. At-will employment offer letter stating FLSA status, bi-weekly pay, I-9 compliance, plus income verification letter (EVL)",
+  "documents": "At-Will Offer Letter USD 12, Employment Verification Letter (EVL) USD 10",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-4",
+  "country": "USA",
+  "name": "US Commercial Invoice, Estimate and Receipt Bundle",
+  "currency": "USD",
+  "price_text": "USD 6 + 6 + 6 = USD 18 total. Minimum US market $15-$50. USD commercial invoices with EIN field, sales tax breakdown, estimates, and payment receipts with Net terms",
+  "documents": "Commercial Invoice USD 6, Estimate USD 6, Receipt USD 6",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-5",
+  "country": "USA",
+  "name": "State Residential Lease Scribe (TX, CA, NY, FL)",
+  "currency": "USD",
+  "price_text": "USD 20 per lease. Minimum US market $50-$150. Residential lease typed for the visitor's state following statutory grace periods, deposit return windows, and lead paint rules. Document: State Residential Lease USD 20.",
+  "documents": "",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-6",
+  "country": "USA",
+  "name": "US Consumer Dispute, Refund and Billing Error Letters",
+  "currency": "USD",
+  "price_text": "USD 8 per letter. Minimum US market $20-$60. Dispute, refund, and billing error letters to US companies, banks, card issuers, and landlords",
+  "documents": "Refund Request Letter USD 8, Billing Error Letter (FCBA) USD 8, Consumer Dispute Letter USD 8",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-7",
+  "country": "USA",
+  "name": "Mutual NDA, Independent Contractor (1099) and MOU Templates",
+  "currency": "USD",
+  "price_text": "USD 14 + 16 + 14 = USD 44 total. Minimum US market $110. Standard US templates: mutual NDA, independent contractor agreement for 1099 contractors, and MOU",
+  "documents": "Mutual NDA USD 14, Independent Contractor Agreement (1099) USD 16, MOU USD 14",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-8",
+  "country": "USA",
+  "name": "US Graduate School SOP and Scholarship Essay",
+  "currency": "USD",
+  "price_text": "USD 30 + 30 = USD 60 total. Minimum US market $75-$250. Statement of purpose and scholarship essay for US graduate school applications matched with the visitor's background",
+  "documents": "Statement of Purpose (SOP) USD 30, Scholarship Essay USD 30",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-9",
+  "country": "USA",
+  "name": "IRS Form W-9, Form SS-4 (EIN) and Local Permit Prefill Help",
+  "currency": "USD",
+  "price_text": "USD 20 + 8 + 20 = USD 48 total. Minimum US market $120. 3-part prefill packet: IRS Form SS-4 Lines 1-17, Form W-9 prefilled, and local permit worksheet",
+  "documents": "Form SS-4 (EIN) Prefill USD 20, Form W-9 Prefill USD 8, Local Permit Prefill USD 20",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-10",
+  "country": "USA",
+  "name": "Complete US Job Bundle: Resume + Cover Letter + LinkedIn",
+  "currency": "USD",
+  "price_text": "USD 30 + 10 + 20 = USD 60 total. Minimum US market $150-$400. The complete US job packet: 1-page ATS resume, custom cover letter, and complete LinkedIn headline and About",
+  "documents": "ATS Resume USD 30, Cover Letter USD 10, LinkedIn Profile USD 20",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-11",
+  "country": "USA",
+  "name": "One-Page Federal Capability Statement and SAM.gov / DBA Worksheet",
+  "currency": "USD",
+  "price_text": "USD 60 + 20 = USD 80 total. Minimum US market $150-$1,500. Federal capability statement in 5 sections (UEI, CAGE, NAICS, PSC) plus Texas Form 503 DBA worksheet",
+  "documents": "Federal Capability Statement USD 60, SAM.gov / DBA Worksheet USD 20",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-12",
+  "country": "USA",
+  "name": "Fillable PDF Form Creation and Digital Intake Setup",
+  "currency": "USD",
+  "price_text": "USD 8 per fillable PDF form. Minimum US market $20-$250. Paper or Word forms turned into fillable PDFs with named Acrobat fields, checkboxes, and HIPAA consent blocks. Document: Fillable PDF Form USD 8.",
+  "documents": "",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-13",
+  "country": "USA",
+  "name": "Medical Provider Credentialing Data Entry (NPI and CAQH Profile)",
+  "currency": "USD",
+  "price_text": "USD 40 per credentialing profile. Minimum US market $100. Master credentialing sheet mapped to NPPES CMS-10114 and CAQH standards with zero unexplained gaps. Document: Credentialing Master Sheet USD 40.",
+  "documents": "",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "usa-14",
+  "country": "USA",
+  "name": "Certified English Translation (USCIS Format) and Visa DS-160 Scribe",
+  "currency": "USD",
+  "price_text": "USD 8 + 20 = USD 28 total. Minimum US market $20-$150. USCIS-format certified English translation under 8 CFR 103.2(b)(3) plus DS-160 online form clerical worksheet",
+  "documents": "Certified Translation (USCIS Format) USD 8, DS-160 Scribe Worksheet USD 20",
+  "order_url": "https://nationsdocs.com/usa"
+ },
+ {
+  "id": "uk-1",
+  "country": "UK",
+  "name": "CV + Cover Letter (British A4)",
+  "currency": "GBP",
+  "price_text": "GBP 18 + 6 = GBP 24 total. Minimum UK market 60 pounds. 1-2 page British CV on A4 paper using British spelling and formatting compliant with Equality Act 2010",
+  "documents": "CV (British A4) GBP 18, Cover Letter GBP 6",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-2",
+  "country": "UK",
+  "name": "Job Application, Supporting Statement, Salary Review and Flexible Working Letters",
+  "currency": "GBP",
+  "price_text": "GBP 8 to 10 per letter. Minimum UK market 20-25 pounds. Four complete UK career letters: application, supporting statement, salary review, and s.80F flexible working request",
+  "documents": "Job Application Letter GBP 8, Supporting / Personal Statement GBP 10, Salary Review / Promotion Letter GBP 10, Statutory Flexible Working Request (ERA s.80F) GBP 8",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-3",
+  "country": "UK",
+  "name": "UK Employment and HR Letters (Offer + Day-One s.1 Statement, Income Letter and Reference)",
+  "currency": "GBP",
+  "price_text": "GBP 8 + 6 + 4 = GBP 18 total. Minimum UK market 45 pounds. Offer with day-one s.1 ERA 1996 statement, employer income confirmation, and ACAS-compliant reference",
+  "documents": "Offer and Day-One s.1 Statement GBP 8, Employer Income Confirmation Letter GBP 6, Factual Employment Reference GBP 4",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-4",
+  "country": "UK",
+  "name": "UK VAT / Sole-Trader Invoice, Quotation and Receipt Bundle",
+  "currency": "GBP",
+  "price_text": "GBP 4 + 4 + 4 = GBP 12 total. Minimum UK market 30 pounds. Companies Act 2006 trading disclosures, HMRC VAT Notice 700 format, Faster Payments details, and late interest notes",
+  "documents": "VAT / Standard Invoice GBP 4, Quotation GBP 4, Payment Receipt GBP 4",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-5",
+  "country": "UK",
+  "name": "Assured Periodic Tenancy Agreement Scribe, England, Renters' Rights Act 2026",
+  "currency": "GBP",
+  "price_text": "GBP 16 per tenancy agreement. Minimum UK market 40 pounds. Monthly assured periodic tenancy under hand (s.54(2) LPA 1925) citing Renters' Rights Act 2026 and deposit caps. Document: Assured Periodic Tenancy Agreement (England) GBP 16.",
+  "documents": "",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-6",
+  "country": "UK",
+  "name": "UK Consumer Rights Act 2015, Refund, Cancellation and Ombudsman Letters",
+  "currency": "GBP",
+  "price_text": "GBP 6 per letter. Minimum UK market 15 pounds. Three consumer letters: Energy Ombudsman 8-week rule, Consumer Rights Act 2015 s.9/s.20, and cooling-off cancellation",
+  "documents": "Formal Complaint / Ombudsman Letter GBP 6, Consumer Rights Act 2015 Refund Letter GBP 6, Contract / Direct Debit Cancellation Letter GBP 6",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-7",
+  "country": "UK",
+  "name": "UK Mutual NDA, Freelance Consultancy (Outside IR35) and MOU Templates",
+  "currency": "GBP",
+  "price_text": "GBP 10 + 14 + 10 = GBP 34 total. Minimum UK market 85 pounds. Three templates: mutual NDA (England and Wales) with UK GDPR terms, outside-IR35 consultancy agreement, and MOU",
+  "documents": "Mutual NDA (England and Wales) GBP 10, Consultancy Agreement (Outside IR35) GBP 14, MOU (England and Wales) GBP 10",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-8",
+  "country": "UK",
+  "name": "UCAS 3-Question Personal Statement (2026+), Postgrad SOP and Scholarship Letter",
+  "currency": "GBP",
+  "price_text": "GBP 24 + 16 = GBP 40 total. Minimum UK market 100 pounds. Structured answers to the official 3-question UCAS format (4,000 character total count) plus scholarship application letter",
+  "documents": "UCAS 3-Question Statement / Postgrad SOP GBP 24, Scholarship Application Letter GBP 16",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-9",
+  "country": "UK",
+  "name": "Companies House IN01, HMRC CWF1 / Starter Checklist and Council Form Packet",
+  "currency": "GBP",
+  "price_text": "GBP 14 + 8 + 10 = GBP 32 total. Minimum UK market 80 pounds. Companies House Form IN01 worksheet under ECCTA 2023, HMRC Form CWF1, and Council Tax discount prefill",
+  "documents": "Companies House Form IN01 Worksheet GBP 14, HMRC CWF1 / Starter Checklist Prefill GBP 8, Local Council Form Prefill GBP 10",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-10",
+  "country": "UK",
+  "name": "Complete UK Job Bundle: CV + Cover Letter + LinkedIn",
+  "currency": "GBP",
+  "price_text": "GBP 18 + 6 + 16 = GBP 40 total. Minimum UK market 100 pounds. Unified UK career package: 1-2 page British CV, tailored cover letter, and complete LinkedIn headline and About rewrite",
+  "documents": "CV (British A4) GBP 18, Cover Letter GBP 6, LinkedIn Profile GBP 16",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-11",
+  "country": "UK",
+  "name": "UK Supplier Capability Statement and Contracts Finder Worksheet (Procurement Act 2023)",
+  "currency": "GBP",
+  "price_text": "GBP 44 + 16 = GBP 60 total. Minimum UK market 150 pounds. Procurement profile highlighting PPN 06/20 social value, PPN 06/21 net zero, CPV codes, and SQ worksheet",
+  "documents": "UK Supplier Capability Statement GBP 44, Contracts Finder / SQ Worksheet GBP 16",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-12",
+  "country": "UK",
+  "name": "Fillable PDF Form Creation and UK GDPR Digital Intake Setup",
+  "currency": "GBP",
+  "price_text": "GBP 6 per fillable PDF form. Minimum UK market 15 pounds. Interactive fillable PDF clinic intake form with UK GDPR Art. 6(1)(b) and Art. 9(2)(h) health consent blocks. Document: Fillable PDF Form (UK GDPR) GBP 6.",
+  "documents": "",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-13",
+  "country": "UK",
+  "name": "NHS / Healthcare and DBS Compliance Master Profile (CQC Schedule 3)",
+  "currency": "GBP",
+  "price_text": "GBP 30 per compliance profile. Minimum UK market 75 pounds. Pre-employment compliance sheet covering all 6 NHS Employment Check Standards and CQC Regulation 19 (Schedule 3). Document: NHS and CQC Schedule 3 Master Sheet GBP 30.",
+  "documents": "",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "uk-14",
+  "country": "UK",
+  "name": "Certified English Translation (UKVI Format) and Standard Visitor Clerical Worksheet",
+  "currency": "GBP",
+  "price_text": "GBP 8 + 14 = GBP 22 total. Minimum UK market 55 pounds. Word-for-word certified translations with the 4-point UKVI declaration, plus Standard Visitor form worksheet",
+  "documents": "Certified Translation (UKVI / GOV.UK Format) GBP 8, Visitor Visa Clerical Worksheet GBP 14",
+  "order_url": "https://nationsdocs.com/uk"
+ },
+ {
+  "id": "canada-1",
+  "country": "Canada",
+  "name": "Resume + Cover Letter",
+  "currency": "CAD",
+  "price_text": "CAD 20 + 12 = CAD 32 total. Market rate CAD 80, discounted. Canadian resume of 1 to 2 pages with a tailored cover letter: professional summary, experience, education, and skills in Canadian spelling",
+  "documents": "Resume CAD 20, Cover Letter CAD 12",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-2",
+  "country": "Canada",
+  "name": "Bilingual Resume and Cover Letter (EN / FR)",
+  "currency": "CAD",
+  "price_text": "CAD 20 + 20 + 12 + 12 = CAD 64 total. Market rate CAD 160, discounted. English and French versions for Quebec, Ottawa, and bilingual postings with language proficiency references",
+  "documents": "Resume (English) CAD 20, Resume (Francais) CAD 20, Cover Letter (English) CAD 12, Lettre de presentation (Francais) CAD 12",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-3",
+  "country": "Canada",
+  "name": "Business Letters Bundle",
+  "currency": "CAD",
+  "price_text": "CAD 28 + 28 + 28 = CAD 84 total. Market rate CAD 210, discounted. Offer, appointment, experience, salary, promotion, and recommendation letter drafts in Canadian English",
+  "documents": "Letter of Offer CAD 28, Salary and Employment Confirmation Letter CAD 28, Recommendation Letter CAD 28",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-4",
+  "country": "Canada",
+  "name": "Invoice, Quote and Receipt Bundle",
+  "currency": "CAD",
+  "price_text": "CAD 20 + 20 + 20 = CAD 60 total. CAD invoices built to CRA tiers with Ontario HST (13%) separate calculation and Net terms",
+  "documents": "Invoice CAD 20, Quote CAD 20, Receipt CAD 20",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-5",
+  "country": "Canada",
+  "name": "Ontario Standard Lease (Form 2229E) Completion",
+  "currency": "CAD",
+  "price_text": "CAD 20 per lease completion. Accurate completion of the mandatory Ontario Standard Lease (Form 2229E) with lawful Section 15 addenda. Document: Ontario Standard Lease (Form 2229E) Completion CAD 20.",
+  "documents": "",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-6",
+  "country": "Canada",
+  "name": "Complaint, Refund and Cancellation Letters",
+  "currency": "CAD",
+  "price_text": "CAD 28 per letter. Market rate CAD 70, discounted. Factual complaint letters to a company, telecom, landlord, or retailer in Canadian English with clear remedy requests",
+  "documents": "Complaint Letter CAD 28, Refund Request Letter CAD 28, Cancellation Letter CAD 28",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-7",
+  "country": "Canada",
+  "name": "NDA, Service Agreement and MOU Templates",
+  "currency": "CAD",
+  "price_text": "CAD 20 + 20 + 20 = CAD 60 total. General Canadian templates: mutual non-disclosure agreement, service agreement, and MOU with custom terms",
+  "documents": "NDA CAD 20, Service Agreement CAD 20, MOU CAD 20",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-8",
+  "country": "Canada",
+  "name": "SOP and Scholarship Application Letter",
+  "currency": "CAD",
+  "price_text": "CAD 48 + 28 = CAD 76 total. Market rate CAD 190, discounted. Statement of purpose (700 to 1,200 words) and scholarship letter for Canadian universities and colleges",
+  "documents": "SOP CAD 48, Scholarship Application Letter CAD 28",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-9",
+  "country": "Canada",
+  "name": "CBCA/OBCA Incorporation, CRA TD1/T2200 and Municipal Packet",
+  "currency": "CAD",
+  "price_text": "CAD 16 + 16 + 16 = CAD 48 total. Market rate CAD 120, discounted. Corporations Canada (CBCA) / Ontario (OBCA) incorporation worksheet, CRA Form TD1/T2200, and municipal prefill",
+  "documents": "Corporations Canada CBCA / OBCA Incorporation Worksheet CAD 16, CRA TD1 / T2200 Worksheet CAD 16, Municipal Prefill Worksheet CAD 16",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-10",
+  "country": "Canada",
+  "name": "Job Bundle: Resume + Cover Letter + LinkedIn",
+  "currency": "CAD",
+  "price_text": "CAD 20 + 12 + 16 = CAD 48 total. Market rate CAD 120, discounted. Canadian resume, tailored cover letter, and LinkedIn headline and About section prepared together",
+  "documents": "Resume CAD 20, Cover Letter CAD 12, LinkedIn Profile CAD 16",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-11",
+  "country": "Canada",
+  "name": "Capability Statement and CanadaBuys Worksheet",
+  "currency": "CAD",
+  "price_text": "CAD 20 + 20 = CAD 40 total. One-page Canadian supplier capability statement (CRA BN, GST/HST, PBN, NAICS, WSIB, CGL) plus CanadaBuys worksheet",
+  "documents": "Capability Statement CAD 20, CanadaBuys Worksheet CAD 20",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-12",
+  "country": "Canada",
+  "name": "Fillable PDF Form Creation and PIPEDA / Law 25 Digital Intake",
+  "currency": "CAD",
+  "price_text": "CAD 20 per fillable PDF form. Paper forms converted into interactive fillable PDFs (or Jotform) with named fields, YYYY-MM-DD dates, and privacy blocks. Document: Fillable PDF Form (PIPEDA / Law 25) CAD 20.",
+  "documents": "",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-13",
+  "country": "Canada",
+  "name": "Healthcare NNAS and VSC Compliance Master Profile",
+  "currency": "CAD",
+  "price_text": "CAD 20 per compliance profile. Consolidated portfolio for nurses and healthcare staff: provincial college registration, NNAS/WES, and Level 3 VSC. Document: Healthcare NNAS and VSC Master Profile CAD 20.",
+  "documents": "",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "canada-14",
+  "country": "Canada",
+  "name": "Certified Translation (IRCC Format) and ATIP / 10-Year History",
+  "currency": "CAD",
+  "price_text": "CAD 10 + 16 = CAD 26 total. Market rate CAD 65, discounted. Word-for-word certified translation with translator block plus zero-gap 10-year personal history worksheet for IMM 5669",
+  "documents": "Certified Translation (IRCC Format) CAD 10, ATIP / 10-Year History Worksheet CAD 16",
+  "order_url": "https://nationsdocs.com/canada"
+ },
+ {
+  "id": "pakistan-1",
+  "country": "Pakistan",
+  "name": "Modern ATS CV + Targeted Cover Letter",
+  "currency": "PKR",
+  "price_text": "PKR 100 + 100 = PKR 200 total. Private sector and corporate ATS-optimized CV accompanied by a bespoke 1-page cover letter",
+  "documents": "Modern ATS CV PKR 100, Cover Letter PKR 100",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-2",
+  "country": "Pakistan",
+  "name": "Marriage and Formal Job Biodata",
+  "currency": "PKR",
+  "price_text": "PKR 200 + 200 = PKR 400 total. Dignified marriage biodata highlighting family background, plus institutional job biodata",
+  "documents": "Marriage Biodata PKR 200, Job Biodata PKR 200",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-3",
+  "country": "Pakistan",
+  "name": "Corporate Employment Letters Pack",
+  "currency": "PKR",
+  "price_text": "PKR 300 + 300 + 300 = PKR 900 total. Comprehensive appointment, experience verification, and salary certificate suite for employers",
+  "documents": "Appointment Letter PKR 300, Experience Certificate PKR 300, Salary Certificate PKR 300",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-4",
+  "country": "Pakistan",
+  "name": "Sales Tax Invoices and Payment Receipts",
+  "currency": "PKR",
+  "price_text": "PKR 200 + 200 + 200 = PKR 600 total. Commercial sales-tax invoices formatted to Section 23 of the Sales Tax Act 1990 with 18% calculation",
+  "documents": "Tax Invoice PKR 200, Commercial Quotation PKR 200, Payment Receipt PKR 200",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-5",
+  "country": "Pakistan",
+  "name": "Rental Agreement (House / Commercial)",
+  "currency": "PKR",
+  "price_text": "PKR 400 + 200 = PKR 600 total. Prepared under the Punjab Rented Premises Act 2009 with rent and security deposit receipts",
+  "documents": "Rental Agreement PKR 400, Rent and Security Deposit Receipt PKR 200",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-6",
+  "country": "Pakistan",
+  "name": "Consumer Dispute and Reversal Letters",
+  "currency": "PKR",
+  "price_text": "PKR 100 per letter. Formal grievance and charge dispute letters citing PTA regulations and Consumer Protection Acts",
+  "documents": "Telecom Dispute Letter PKR 100, Defective Goods Refund Letter PKR 100, Service Cancellation Letter PKR 100",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-7",
+  "country": "Pakistan",
+  "name": "Mutual NDA and Business Agreement Templates",
+  "currency": "PKR",
+  "price_text": "PKR 400 + 400 + 400 = PKR 1,200 total. Symmetrical non-disclosure agreements, freelance contracts, and formal Memorandums of Understanding",
+  "documents": "Mutual NDA PKR 400, Service Agreement PKR 400, Memorandum of Understanding PKR 400",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-8",
+  "country": "Pakistan",
+  "name": "Academic SOP and Scholarship Applications",
+  "currency": "PKR",
+  "price_text": "PKR 400 + 400 = PKR 800 total. Rigorous Statement of Purpose (SOP) and funding letters tailored for university and master's admissions",
+  "documents": "Statement of Purpose PKR 400, Scholarship Application Letter PKR 400",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-9",
+  "country": "Pakistan",
+  "name": "Recruitment and Administrative Worksheets",
+  "currency": "PKR",
+  "price_text": "PKR 100 + 200 + 200 = PKR 500 total. Data-entry preparation for recruitment commissions, Iris NTN profiles, and e-Stamp affidavit formats",
+  "documents": "FPSC / PPSC Recruitment Biodata Worksheet PKR 100, FBR Iris NTN and SECP eZfile Worksheet PKR 200, E-Stamp Affidavit / HEC Undertaking Format PKR 200",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-10",
+  "country": "Pakistan",
+  "name": "Full Executive Job Pack (CV + Cover + LinkedIn)",
+  "currency": "PKR",
+  "price_text": "PKR 100 + 100 + 300 = PKR 500 total. Unified executive presence: ATS CV, bespoke cover letter, and complete LinkedIn headline and About section",
+  "documents": "Professional CV PKR 100, Cover Letter PKR 100, LinkedIn Profile Optimization PKR 300",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-11",
+  "country": "Pakistan",
+  "name": "Corporate Capability Statement and EPADS Bidding",
+  "currency": "PKR",
+  "price_text": "PKR 400 + 400 = PKR 800 total. A4 capability sheet highlighting PEC category, NTN, STRN, and completed contracts plus PPRA worksheet",
+  "documents": "Company Capability Statement PKR 400, PPRA EPADS / PEC Bidding Worksheet PKR 400",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-12",
+  "country": "Pakistan",
+  "name": "Interactive Fillable PDF Form Creation",
+  "currency": "PKR",
+  "price_text": "PKR 300 per fillable PDF form. Convert clinic, school, or business paper forms into fillable PDFs with masks, date fields, and consent blocks. Document: Interactive Fillable PDF Form PKR 300.",
+  "documents": "",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-13",
+  "country": "Pakistan",
+  "name": "Healthcare Credentialing and DataFlow Master Sheet",
+  "currency": "PKR",
+  "price_text": "PKR 400 per credentialing profile. Structured credentials profile for doctors and nurses applying for hospital roles and DataFlow verification. Document: PMDC / PNC and DataFlow Credentialing Sheet PKR 400.",
+  "documents": "",
+  "order_url": "https://nationsdocs.com/pakistan"
+ },
+ {
+  "id": "pakistan-14",
+  "country": "Pakistan",
+  "name": "Certified Translation (Nikah Nama / NADRA) and Visa Pack",
+  "currency": "PKR",
+  "price_text": "PKR 400 + 400 = PKR 800 total. Word-for-word certified translations of official Urdu records with translator accuracy certificates",
+  "documents": "Certified Translation (Nikah Nama Clauses 1-25) PKR 400, Visa Application Worksheet PKR 400",
+  "order_url": "https://nationsdocs.com/pakistan"
+ }
+]

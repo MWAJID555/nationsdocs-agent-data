@@ -1,0 +1,16 @@
+{
+  "manifest_version": "0.2",
+  "name": "nationsdocs-agent-data",
+  "display_name": "NationsDocs Agent Data",
+  "version": "0.1.0",
+  "description": "Search NationsDocs clerical document drafting services by keyword and country, with stated prices and order pages. Not legal advice.",
+  "author": {"name": "MWAJID555", "url": "https://github.com/MWAJID555"},
+  "homepage": "https://github.com/MWAJID555/nationsdocs-agent-data",
+  "server": {"type": "python", "entry_point": "server.py",
+    "mcp_config": {"command": "python3", "args": ["${__dirname}/server.py"]}},
+  "tools": [
+    {"name": "search_services", "description": "Search services by keyword and country (USA, UK, Canada, Pakistan)"},
+    {"name": "get_service", "description": "Get one service by id, e.g. uk-4"},
+    {"name": "catalogue_stats", "description": "Counts of services by country and currency"}
+  ]
+}

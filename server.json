@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MWAJID555/nationsdocs-agent-data",
+  "title": "NationsDocs Agent Data",
+  "description": "Search NationsDocs clerical document services, prices and order pages. Not legal advice.",
+  "version": "0.1.0",
+  "websiteUrl": "https://nationsdocs.com",
+  "repository": {"url": "https://github.com/MWAJID555/nationsdocs-agent-data", "source": "github"}
+}
